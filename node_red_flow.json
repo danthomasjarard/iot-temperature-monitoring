@@ -1,0 +1,132 @@
+[
+    {
+        "id": "67d405b3b9c8f2ef",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "dd0c139712644c3e",
+        "type": "debug",
+        "z": "67d405b3b9c8f2ef",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 400,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "65c84ca38f72ad95",
+        "type": "http in",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "url": "/temperature",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 170,
+        "y": 180,
+        "wires": [
+            [
+                "dd0c139712644c3e",
+                "4ff103e43f759103",
+                "e94e990e737e251d"
+            ]
+        ]
+    },
+    {
+        "id": "4ff103e43f759103",
+        "type": "http response",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 350,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "e94e990e737e251d",
+        "type": "function",
+        "z": "67d405b3b9c8f2ef",
+        "name": "function 1",
+        "func": "msg.payload = msg.payload.temperature;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 180,
+        "wires": [
+            [
+                "6333d8668744e02a"
+            ]
+        ]
+    },
+    {
+        "id": "6333d8668744e02a",
+        "type": "ui_gauge",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "3ceb1231a0860bf5",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temperature",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 630,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "3ceb1231a0860bf5",
+        "type": "ui_group",
+        "name": "Temperature Group",
+        "tab": "6f981f62305c5ee4",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "6f981f62305c5ee4",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c4bda4ec52bf404f",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
