@@ -1,0 +1,633 @@
+[
+    {
+        "id": "67d405b3b9c8f2ef",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ad42ffcd8dca666f",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "9db526e8e590d88f",
+        "type": "ui_tab",
+        "name": "Site Summary",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "d2eb94f0f84c47c4",
+        "type": "ui_group",
+        "name": "Historic Data - Temperature",
+        "tab": "9db526e8e590d88f",
+        "order": 5,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "2918dbb18d04afbf",
+        "type": "ui_group",
+        "name": "Historic Data - Humidity",
+        "tab": "9db526e8e590d88f",
+        "order": 6,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "6fb49afec43490a1",
+        "type": "ui_group",
+        "name": "Historic Data - Rectifier Voltage",
+        "tab": "9db526e8e590d88f",
+        "order": 7,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "98413b424e9019bb",
+        "type": "ui_group",
+        "name": "Historic Data - AHU Health",
+        "tab": "9db526e8e590d88f",
+        "order": 8,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3ceb1231a0860bf5",
+        "type": "ui_group",
+        "name": "Site Temperature",
+        "tab": "9db526e8e590d88f",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "647dbfc20c529755",
+        "type": "ui_group",
+        "name": "Site Humidity",
+        "tab": "9db526e8e590d88f",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "43e63360ae3b0511",
+        "type": "ui_group",
+        "name": "Rectifier Health",
+        "tab": "9db526e8e590d88f",
+        "order": 3,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "5ceca787272dc390",
+        "type": "ui_group",
+        "name": "AHU Filter Health",
+        "tab": "9db526e8e590d88f",
+        "order": 4,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "dd0c139712644c3e",
+        "type": "debug",
+        "z": "67d405b3b9c8f2ef",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 420,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "65c84ca38f72ad95",
+        "type": "http in",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "url": "/RMS_Telecom",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 180,
+        "y": 180,
+        "wires": [
+            [
+                "dd0c139712644c3e",
+                "4ff103e43f759103",
+                "e94e990e737e251d",
+                "943e35b641737d94",
+                "d9db22dfc52e8f82",
+                "bb7797e47d6d2421"
+            ]
+        ]
+    },
+    {
+        "id": "4ff103e43f759103",
+        "type": "http response",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 410,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "e94e990e737e251d",
+        "type": "function",
+        "z": "67d405b3b9c8f2ef",
+        "name": "function 1",
+        "func": "msg.payload = msg.payload.temperature;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 80,
+        "wires": [
+            [
+                "6333d8668744e02a",
+                "5a7bd658b3c6e939"
+            ]
+        ]
+    },
+    {
+        "id": "6333d8668744e02a",
+        "type": "ui_gauge",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "3ceb1231a0860bf5",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temperature",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "35",
+        "seg2": "35",
+        "diff": false,
+        "className": "",
+        "x": 630,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "943e35b641737d94",
+        "type": "function",
+        "z": "67d405b3b9c8f2ef",
+        "name": "function 2",
+        "func": "msg.payload = msg.payload.humidity;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 200,
+        "wires": [
+            [
+                "0c7b2382af1b5222",
+                "3f68e91a307342f4"
+            ]
+        ]
+    },
+    {
+        "id": "0c7b2382af1b5222",
+        "type": "ui_gauge",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "647dbfc20c529755",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Humidity",
+        "label": "%RH",
+        "format": "{{value}}",
+        "min": "30",
+        "max": "99",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "75",
+        "seg2": "75",
+        "diff": false,
+        "className": "",
+        "x": 620,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "3b5a8e8673cc0b75",
+        "type": "ui_gauge",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "43e63360ae3b0511",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Battery Voltage",
+        "label": "V",
+        "format": "{{value}}",
+        "min": "47",
+        "max": "55",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "49",
+        "seg2": "49.1",
+        "diff": false,
+        "className": "",
+        "x": 640,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "d9db22dfc52e8f82",
+        "type": "function",
+        "z": "67d405b3b9c8f2ef",
+        "name": "function 3",
+        "func": "msg.payload = msg.payload.battery_voltage;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 320,
+        "wires": [
+            [
+                "3b5a8e8673cc0b75",
+                "74033b0cedde262a"
+            ]
+        ]
+    },
+    {
+        "id": "bb7797e47d6d2421",
+        "type": "function",
+        "z": "67d405b3b9c8f2ef",
+        "name": "function 4",
+        "func": "msg.payload = msg.payload.differential_pressure;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 440,
+        "wires": [
+            [
+                "91c2a39d8cfa389c",
+                "0b559baef7f616e5"
+            ]
+        ]
+    },
+    {
+        "id": "91c2a39d8cfa389c",
+        "type": "ui_gauge",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "5ceca787272dc390",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Differential Pressure",
+        "label": "Pa",
+        "format": "{{value}}",
+        "min": "0.25",
+        "max": "2.0",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "1.0",
+        "seg2": "1.1",
+        "diff": false,
+        "className": "",
+        "x": 660,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "5a7bd658b3c6e939",
+        "type": "ui_chart",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "d2eb94f0f84c47c4",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "Temperature Trend",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "50",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 650,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3f68e91a307342f4",
+        "type": "ui_chart",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "2918dbb18d04afbf",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "Humidity Trend",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "30",
+        "ymax": "99",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 640,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "74033b0cedde262a",
+        "type": "ui_chart",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "6fb49afec43490a1",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "Rectifier Voltage Trend",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "47",
+        "ymax": "55",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 660,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0b559baef7f616e5",
+        "type": "ui_chart",
+        "z": "67d405b3b9c8f2ef",
+        "name": "",
+        "group": "98413b424e9019bb",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "AHU Filter Health Trend",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0.5",
+        "ymax": "2",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b5477dbef6281e1d",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
